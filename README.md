@@ -1,2 +1,42 @@
-# deepseek-harness-legal
-Terms of Service and Privacy Policy for the DeepSeek Harness Discord app
+# Discord Team
+
+Terms of Service and Privacy Policy pages for our Discord apps, hosted with GitHub Pages.
+
+This repository is the shared home for the legal pages of all of our Discord applications — not just one app. Each app gets its own Terms of Service and Privacy Policy pages here, and the links are used in the Discord Developer Portal.
+
+🌐 Website: https://baozhididi.github.io/Discord_Team/
+
+## Apps
+
+### DeepSeek Harness
+
+A Discord integration for interacting with a DeepSeek Harness instance.
+
+- 📜 [Terms of Service](https://baozhididi.github.io/Discord_Team/terms.html)
+- 🔒 [Privacy Policy](https://baozhididi.github.io/Discord_Team/privacy.html)
+
+## Adding a new app
+
+New apps go in their own folder, so every app's pages stay separate and links never clash:
+
+```text
+<app-name>/
+  index.html      app landing page linking to its legal pages
+  terms.html      Terms of Service
+  privacy.html    Privacy Policy
+```
+
+That gives each app stable links like:
+
+```text
+https://baozhididi.github.io/Discord_Team/<app-name>/terms.html
+https://baozhididi.github.io/Discord_Team/<app-name>/privacy.html
+```
+
+Then add the app to the list above and to the site homepage (`index.html`).
+
+> Note: DeepSeek Harness was the first app published here, so its pages live at the repository root (`terms.html` / `privacy.html`) to keep its existing links working.
+
+## Contact
+
+Questions about any of these pages: https://github.com/baozhididi
