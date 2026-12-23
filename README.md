@@ -15,6 +15,13 @@ A Discord integration for interacting with a DeepSeek Harness instance.
 - 📜 [Terms of Service](https://baozhididi.github.io/Discord_Team/terms.html)
 - 🔒 [Privacy Policy](https://baozhididi.github.io/Discord_Team/privacy.html)
 
+### 熊伟
+
+A Discord integration for interacting with an AI agent running on OpenClaw.
+
+- 📜 [Terms of Service](https://baozhididi.github.io/Discord_Team/xiongwei/terms.html)
+- 🔒 [Privacy Policy](https://baozhididi.github.io/Discord_Team/xiongwei/privacy.html)
+
 ## Adding a new app
 
 New apps go in their own folder, so every app's pages stay separate and links never clash:
