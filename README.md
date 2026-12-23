@@ -22,6 +22,13 @@ A Discord integration for interacting with an AI agent running on OpenClaw.
 - 📜 [Terms of Service](https://baozhididi.github.io/Discord_Team/xiongwei/terms.html)
 - 🔒 [Privacy Policy](https://baozhididi.github.io/Discord_Team/xiongwei/privacy.html)
 
+### 熊伟 (Ops)
+
+A Discord integration for interacting with an operations AI agent running on an OpenClaw gateway.
+
+- 📜 [Terms of Service](https://baozhididi.github.io/Discord_Team/xiongwei-ops/terms.html)
+- 🔒 [Privacy Policy](https://baozhididi.github.io/Discord_Team/xiongwei-ops/privacy.html)
+
 ## Adding a new app
 
 New apps go in their own folder, so every app's pages stay separate and links never clash:
